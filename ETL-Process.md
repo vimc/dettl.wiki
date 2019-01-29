@@ -10,4 +10,8 @@ Next Xiang opens the `transform.R` script and again has an empty function he nee
 
 Xiang completes the transform script, ensuring that the output is a list of data frames which represents database tables. Xiang wants to check the data import process so far so he runs `extract <- dettl::extract()` and `trans <- dettl::transform()` functions on the directory. In his R session he can look at the output of the transform step to check that the data is sensible and that it conforms to the database schema. 
 
- 
+Satisfied with the extract and transform stages Xiang opens the `test.R` and completes the `test` function. He adds a set of checks to this function which will be run on the database during a transaction to verify that the database update is behaving as expected. As he is expecting the update to add new columns to the `demographic_statistic` table he adds a check that the number of rows increases by 10. He then uses the `dettl::test()` function to ensure that the tests pass.
+
+Xiang now wants to check his import process end to end to ensure that it is working as expected. He runs the import process in dry run mode and can see that the output printed to the console is as he expected and that all the tests pass. 
+
+He pushes his changes to repository ready for the reviewer to check and run on the database.
