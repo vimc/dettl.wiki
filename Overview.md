@@ -12,4 +12,4 @@ The goal of the repository is to provide a way for making data ingestion easier,
 
 **Load** - Step is responsible for actually loading the transformed data into the database. Expect this will be a set of update queries which get run on the database.
 
-You will be able to run steps individually or run the process up to a certain step. Meaning you can run the extract and transform against a read only version of the DB and can check that the output of the transform looks good.
+You will be able to run steps individually or run the process up to a certain step. Meaning you can run the extract and transform against a read only version of the DB and can check that the output of the transform looks correct.
