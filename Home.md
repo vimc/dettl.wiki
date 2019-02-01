@@ -2,11 +2,6 @@
 
 * [Overview](overview)
 * [Usage](usage) move into README, vignettes etc. when appropriate
-* Steps
-   * [Extract](extract)
-   * [Transform](transform)
-   * [Test](test)
-   * [Load](load)
 * Features
    * [First cut ETL process](etlProcess)
    * Transform step automatically ensures output conforms to DB schema
