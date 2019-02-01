@@ -2,7 +2,7 @@
 
 ![flowchart](https://github.com/vimc/dettl/blob/master/images/dettlFlowchard.png)
 
-The goal of the repository is to provide a way for making data ingestion easier, more testable and more robust. We aim to that by employing an ETL (extract, transform, load) like workflow. Extract, transform, test and load. This will enable developers of import to separate their code into separate sections. They will be able to test at each stage of the process including defining a suite of acceptance tests that the data upload should conform to.
+The goal of the repository is to provide a way for making data ingestion easier, more testable and more robust. We aim to that by employing an ETL (extract, transform, load) like workflow. Extract, transform, test and load. The aim is to enable researchers to separate their code into separate testable sections including defining a suite of acceptance tests that the data upload should conform to.
 
 **Extract** - Step accesses any required data from the relevant sources (local files or DB queries). The read data can be verified by running set of tests after this step has complete. Data will be output as a list of data frames. Expect that in future reading from local files can be generated automatically.
 
